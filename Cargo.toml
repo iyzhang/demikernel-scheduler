@@ -1,0 +1,16 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
+[package]
+name = "demikernel-scheduler"
+version = "1.0.0"
+authors = ["Microsoft Corporation"]
+edition = "2021"
+description = "Demikernel Scheduler"
+license-file = "../LICENSE.txt"
+
+[dependencies]
+bit-iter = "1.1.1"
+
+[dev-dependencies]
+rand = { version = "0.8.5", features = ["small_rng"] }
